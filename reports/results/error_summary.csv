@@ -1,0 +1,4 @@
+error_type,count,percentage
+Correct,6137,83.76
+False Positive,726,9.91
+False Negative,464,6.33

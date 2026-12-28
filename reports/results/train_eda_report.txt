@@ -1,0 +1,63 @@
+PROJECT 14 - TRAIN DATA EDA
+==================================================
+So dong: 34189
+So cot: 15
+
+1. KIEU DU LIEU
+age                int64
+workclass         string
+fnlwgt             int64
+education         string
+education-num      int64
+marital-status    string
+occupation        string
+relationship      string
+race              string
+sex               string
+capital-gain       int64
+capital-loss       int64
+hours-per-week     int64
+native-country    string
+income            string
+dtype: object
+
+2. GIA TRI THIEU
+age                  0
+workclass         1958
+fnlwgt               0
+education            0
+education-num        0
+marital-status       0
+occupation        1966
+relationship         0
+race                 0
+sex                  0
+capital-gain         0
+capital-loss         0
+hours-per-week       0
+native-country     610
+income               0
+dtype: int64
+
+3. SO DONG TRUNG LAP
+23
+
+4. PHAN BO NHAN
+income
+<=50K    26008
+>50K      8181
+Name: count, dtype: int64[pyarrow]
+
+income
+<=50K    76.07
+>50K     23.93
+Name: proportion, dtype: double[pyarrow]
+
+5. NGOAI LE THEO IQR
+          feature        Q1        Q3       IQR  lower_bound  upper_bound  outlier_count
+0             age      28.0      48.0      20.0         -2.0         78.0            146
+1          fnlwgt  117674.0  238384.0  120710.0     -63391.0     419449.0            998
+2   education-num       9.0      12.0       3.0          4.5         16.5           1286
+3    capital-gain       0.0       0.0       0.0          0.0          0.0           2817
+4    capital-loss       0.0       0.0       0.0          0.0          0.0           1591
+5  hours-per-week      40.0      45.0       5.0         32.5         52.5           9433

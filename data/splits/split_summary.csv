@@ -1,0 +1,7 @@
+dataset,income,count,percentage
+train,<=50K,26008,76.07
+train,>50K,8181,23.93
+validation,<=50K,5573,76.07
+validation,>50K,1753,23.93
+test,<=50K,5574,76.07
+test,>50K,1753,23.93
